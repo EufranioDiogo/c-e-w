@@ -11,7 +11,7 @@ const CONFIG = {
   weddingDate: "2026-11-27T00:00:00",
 
   // Número de WhatsApp Business dos noivos, em formato internacional, SEM "+" e sem espaços
-  whatsappNumber: "244922873628",
+  whatsappNumber: "244939751318",
 };
 
 /* -------------------------------------------------------------------------
